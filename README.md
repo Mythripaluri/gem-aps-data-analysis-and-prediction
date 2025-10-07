@@ -1,5 +1,3 @@
-cat << 'EOF' > README.md
-
 # GEM APS Data Analysis and Prediction
 
 This project analyzes the **Global Entrepreneurship Monitor (GEM) Adult Population Survey (APS)** data (2019–2021) to **predict entrepreneurial intention** using demographic and attitude-based features.
