@@ -44,6 +44,4 @@ The workflow includes **data preprocessing, exploratory analysis, and machine le
 ```bash
 git clone https://github.com/Mythripaluri/gem-aps-data-analysis-and-prediction.git
 cd gem-aps-data-analysis-and-prediction
-pip install -r requirements.txt
-python train_model.py
 ```
